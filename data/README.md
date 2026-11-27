@@ -2,7 +2,7 @@
 [Teen_Mental_Health_Dataset.csv](./Teen_Mental_Health_Dataset.csv)
 
 ## Source
-[Social_Media_Impact_on_Mental Health](https://www.kaggle.com/datasets/sunil123kumar/social-media-impact-on-mental-health) by Sunil Kumar on https://www.kaggle.com/
+[Social_Media_Impact_on_Mental Health](https://www.kaggle.com/datasets/sunil123kumar/social-media-impact-on-mental-health) by Sunil Kumar on https://www.kaggle.com/. 1200 sythetic examples, 13 features.
 
 ## Licence and Terms
 

@@ -1,7 +1,7 @@
 from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import OneHotEncoder, OrdinalEncoder
 
-def preprocessor(remainder="passthrough"):
+def get_preprocessor(prune_irrelevant_features=False):
 
     transformers = [
         (
@@ -16,7 +16,7 @@ def preprocessor(remainder="passthrough"):
         ),
     ]
 
-    if remainder == "drop":
+    if prune_irrelevant_features:
         transformers.append(
             (
                 "keep",
@@ -27,5 +27,5 @@ def preprocessor(remainder="passthrough"):
 
     return ColumnTransformer(
         transformers=transformers,
-        remainder=remainder
+        remainder = prune_irrelevant_features and "drop" or "passthrough"
     )
