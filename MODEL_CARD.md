@@ -21,6 +21,8 @@ Features such as age, gender, platform usage, physical activity, etc do not cont
 
 Model holds up very well for alternate environments.
 
+Due to age and gender not being a contributor to the decisions, the model is limited for scenarios where comparing depression rate amongst age and gender is desired.
+
 ## Data
 ### Source
 [Social_Media_Impact_on_Mental Health](https://www.kaggle.com/datasets/sunil123kumar/social-media-impact-on-mental-health) by Sunil Kumar on https://www.kaggle.com/. 1200 synthetic examples, 13 features.
@@ -30,8 +32,9 @@ Model holds up very well for alternate environments.
 [Link to Licence](https://www.mit.edu/~amini/LICENSE.md)
 
 The findings of this project are not a substitute for a medical diagnosis of any medical conditions with
-symptoms of anxiety, stress or depression; they are predications based on a finite dataset. Dataset
-published on Kaggle ([Terms](https://www.kaggle.com/terms), [Privacy](https://www.kaggle.com/privacy)) by user “Sunil Kumar”.
+symptoms of anxiety, stress or depression; they are predications based on a finite dataset. 
+
+Dataset published on Kaggle ([Terms](https://www.kaggle.com/terms), [Privacy](https://www.kaggle.com/privacy)) by user “Sunil Kumar”.
 
 ### Training Data
 840 stratified examples. 5 stratified validation folds.
